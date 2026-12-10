@@ -19,7 +19,7 @@ export const manifest = setupManifest({
       arch: ['x86_64', 'aarch64'],
     },
     valkey: {
-      source: { dockerTag: 'valkey/valkey:9.0.6-alpine' },
+      source: { dockerTag: 'valkey/valkey:9.2.1-alpine' },
       arch: ['x86_64', 'aarch64'],
     },
     web: {

@@ -1,5 +1,5 @@
 # Upstream publishes the web app as an amd64-only image of static files; they run on any arch.
-FROM --platform=linux/amd64 standardnotes/web:3705e5674d6934deccd2177739031bf3827811e6@sha256:de6f06a417f85bc30d6720a082d4342ebaf637567947b9bb7b50dc06956e2c9f AS web
+FROM --platform=linux/amd64 standardnotes/web:f4710a5bc9d8e619bb13533f9e9a9e02fba2b811@sha256:0ab741d620c55b5fe80e2d2a51ecc49f387584db0bda6aae1fe2fc4eb656f01c AS web
 
 FROM nginx:1.29.3-alpine
 
