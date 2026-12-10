@@ -1,4 +1,5 @@
 .git
+.startos
 .gitmodules
 node_modules
 javascript
