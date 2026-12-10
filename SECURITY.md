@@ -10,9 +10,9 @@ policy.
 
 Report privately, never in a public issue, pull request or discussion. Email:
 
-- Address: information@privkey.io
-- OpenPGP key: `548D 1927 B7CB D80D 9A45  1124 6203 839E 6053 1EE4`, published at
-  <https://api.protonmail.ch/pks/lookup?op=get&search=information@privkey.io>
+- Address: security@privkey.io
+- OpenPGP key: `E749 1A98 55C1 B9D7 99B6  B491 B835 2708 95A8 0B0B`, published at
+  <https://api.protonmail.ch/pks/lookup?op=get&search=security@privkey.io>
 
 Or report it through GitHub private vulnerability reporting:
 <https://github.com/privkeyio/standardnotes-startos/security/advisories/new>
