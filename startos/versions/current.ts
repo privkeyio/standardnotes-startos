@@ -4,15 +4,15 @@ export const current = VersionInfo.of({
   version: '1.23.9:2',
   releaseNotes: {
     en_US:
-      'Updates Node.js to 22.24.0, a security release. Standard Notes itself is unchanged.',
+      'Security updates for Node.js 22.24.0, nginx 1.30.9, and Valkey 9.2.2. Standard Notes itself is unchanged.',
     es_ES:
-      'Actualiza Node.js a 22.24.0, una versión de seguridad. Standard Notes no cambia.',
+      'Actualizaciones de seguridad para Node.js 22.24.0, nginx 1.30.9 y Valkey 9.2.2. Standard Notes no cambia.',
     de_DE:
-      'Aktualisiert Node.js auf 22.24.0, ein Sicherheitsupdate. Standard Notes selbst bleibt unverändert.',
+      'Sicherheitsupdates für Node.js 22.24.0, nginx 1.30.9 und Valkey 9.2.2. Standard Notes selbst bleibt unverändert.',
     pl_PL:
-      'Aktualizuje Node.js do wersji 22.24.0 z poprawkami bezpieczeństwa. Sam Standard Notes pozostaje bez zmian.',
+      'Aktualizacje zabezpieczeń Node.js 22.24.0, nginx 1.30.9 i Valkey 9.2.2. Sam Standard Notes pozostaje bez zmian.',
     fr_FR:
-      'Met à jour Node.js vers la version 22.24.0, une version de sécurité. Standard Notes lui-même reste inchangé.',
+      'Mises à jour de sécurité pour Node.js 22.24.0, nginx 1.30.9 et Valkey 9.2.2. Standard Notes lui-même reste inchangé.',
   },
   migrations: {
     up: async () => {},

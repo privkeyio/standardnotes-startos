@@ -1,7 +1,7 @@
 # Upstream publishes the web app as an amd64-only image of static files; they run on any arch.
 FROM --platform=linux/amd64 standardnotes/web:f4710a5bc9d8e619bb13533f9e9a9e02fba2b811@sha256:0ab741d620c55b5fe80e2d2a51ecc49f387584db0bda6aae1fe2fc4eb656f01c AS web
 
-FROM nginx:1.29.3-alpine
+FROM nginx:1.30.9-alpine
 
 COPY --from=web /usr/share/nginx/html /usr/share/nginx/html
 

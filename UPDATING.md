@@ -48,3 +48,12 @@ curl -s "https://hub.docker.com/v2/repositories/standardnotes/web/tags/$P" | jq 
 ```
 
 Pin `$P` and that digest. The build fails if `index.html` no longer carries the `window.defaultSyncServer` and `window.websocketUrl` lines it rewrites. Bump it with the server rather than on its own schedule: an app newer than the server may call endpoints the server lacks.
+
+## Supporting images
+
+| Component | Pin | Image tag |
+| --- | --- | --- |
+| [Valkey](https://github.com/valkey-io/valkey/tags) | `images.valkey.source.dockerTag` in `startos/manifest/index.ts` | `valkey/valkey:<version>-alpine` |
+| [nginx stable](https://nginx.org/en/download.html) | Final `FROM` in `web/Dockerfile` | `nginx:<version>-alpine` |
+
+Confirm each tag has `amd64` and `arm64` images.
